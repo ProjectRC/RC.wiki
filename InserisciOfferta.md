@@ -11,7 +11,7 @@
    </tr>
    <tr>
       <td>resource:</td>
-      <td>/inserisciOfferta</td>
+      <td>/api/inserisciOfferta</td>
    </tr>
    <tr>
       <td>headers:</td>
