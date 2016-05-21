@@ -38,4 +38,4 @@
       RabbitMQ    
 
 ## API REST implementate
-[Lista API REST](github.com)
+[Lista API REST](https://github.com/ProjectRC/RC/wiki/API)
