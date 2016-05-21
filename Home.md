@@ -15,7 +15,7 @@
 ***
 
 ## Architettura
-
+![](https://www.dropbox.com/s/7yov5r6wbeyj67u/RC.png?oref=e&n=250691577)
 ***
 ## Servizi
 * Servizi REST esterni
