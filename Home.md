@@ -38,7 +38,7 @@
       <li> Linkedin </li>
 <b>Servizio di notifiche asincrone</b>    
 
-      <li> RabbitMQ</li>    
+      * RabbitMQ    
 
 ## API REST implementate
 [Lista API REST](https://github.com/ProjectRC/RC/wiki/API)
