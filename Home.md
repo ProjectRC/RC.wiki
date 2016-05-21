@@ -18,24 +18,24 @@
 ![](http://i.imgur.com/13YjMVP.png)
 ***
 ## Servizi
-* Servizi REST esterni
+<b>Servizi REST esterni</b>
 
-       Firebase   
-       Twitter     
-       Linkedin    
-       Google Maps    
-       Messenger    
-       Microsoft Translater
-* Servizi commerciali
-      Twitter    
-      Linkedin    
-      Google Maps    
-      Messenger   
-* Servizi OAuth    
-      Twitter   
-      Linkedin       
-* Servizio di notifiche asincrone    
-      RabbitMQ    
+       * Firebase   
+       * Twitter     
+       * Linkedin    
+       * Google Maps    
+       * Messenger    
+       * Microsoft Translater
+<b>Servizi commerciali</b>
+      * Twitter    
+      * Linkedin    
+      * Google Maps    
+      * Messenger   
+<b>Servizi OAuth    </b>
+      * Twitter   
+      * Linkedin       
+<b>Servizio di notifiche asincrone    </b>
+      * RabbitMQ    
 
 ## API REST implementate
 [Lista API REST](https://github.com/ProjectRC/RC/wiki/API)
