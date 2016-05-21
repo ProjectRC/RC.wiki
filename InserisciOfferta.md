@@ -1,7 +1,7 @@
-# ***InserisciOfferta*** 
+<h1><b>InserisciOfferta</b></h1> 
 <table border="1">
     <tr>
-       <td><b>Probprietà</b></td>
+       <td><b>Proprietà</b></td>
        <td><b>Valori</b></td>
    </tr>
  
@@ -27,6 +27,8 @@
    </tr>
 
 </table> 
+
+<h1><b>InserisciOfferta - Body</b></h1> 
 
   
 
