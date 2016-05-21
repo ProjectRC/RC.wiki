@@ -1,5 +1,5 @@
 <h1><b>InserisciOfferta</b></h1> 
-<table width="300" table border="1">
+<table border="1">
     <tr>
        <td><b>Proprietà</b></td>
        <td><b>Valori</b></td>
