@@ -1,7 +1,7 @@
 [Lista API](https://github.com/ProjectRC/RC/wiki/API)
 
 # CercaProvincia
-<table border="1">
+<table>
     <tr>
        <td><b>Proprietà</b></td>
        <td><b>Valori</b></td>
