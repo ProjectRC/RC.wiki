@@ -20,22 +20,22 @@
 ## Servizi
 * Servizi REST esterni
 
-     >  Firebase   
-     >  Twitter     
-     >  Linkedin    
-     >  Google Maps    
-     >  Messenger    
-     >  Microsoft Translater
+       Firebase   
+       Twitter     
+       Linkedin    
+       Google Maps    
+       Messenger    
+       Microsoft Translater
 * Servizi commerciali
-     > Twitter    
-     > Linkedin    
-     > Google Maps    
-     > Messenger   
+      Twitter    
+      Linkedin    
+      Google Maps    
+      Messenger   
 * Servizi OAuth    
-     > Twitter   
-     > Linkedin       
+      Twitter   
+      Linkedin       
 * Servizio di notifiche asincrone    
-     > RabbitMQ    
+      RabbitMQ    
 
 ## API REST implementate
 [Lista API REST](github.com)
