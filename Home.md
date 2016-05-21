@@ -34,8 +34,8 @@
 <b>Servizi OAuth    </b>
       * Twitter   
       * Linkedin       
-<b>Servizio di notifiche asincrone    </b>
-      * RabbitMQ    
+<b>Servizio di notifiche asincrone</b>    
+      *  RabbitMQ    
 
 ## API REST implementate
 [Lista API REST](https://github.com/ProjectRC/RC/wiki/API)
