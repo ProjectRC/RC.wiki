@@ -1,4 +1,4 @@
-<h1><b>InserisciOfferta</b></h1> 
+# InserisciOfferta
 <table border="1">
     <tr>
        <td><b>Proprietà</b></td>
@@ -28,9 +28,29 @@
 
 </table> 
 
-<h1><b>InserisciOfferta - Body</b></h1> 
+***
 
-  
+# InserisciOfferta - Body
+
+ {     
+"titolo":"titolo_annuncio"        
+"testo":"testo_annuncio"         
+"categoria":"categoria_annuncio"         
+"email": "your_email"         
+"citta": "città_annuncio"         
+"provincia": "provincia_annuncio"        
+}    
+
+***
+# Risposta Inserisci Offerta
+
+{      
+"result":"result"     
+"key": "chiave messaggio"     
+"offerta":"offerta inserita"     
+}     
+***
+[Lista API](https://github.com/ProjectRC/RC/wiki/API)
 
     
 
