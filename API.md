@@ -17,6 +17,16 @@ cerca gli annunci per città
 * [Cerca Provincia]()    
 cerca gli annunci per provincia
 * [Cerca Utente]()    
+cerca gli annunci per Utente  
+* [Cancella Offerta]()
+Cancella un annuncio tramite chiave
+* [Sottoscrivi Categoria]()    
+...   
+* [Visualizza Annuncio con Categoria]()    
+...    
+* [Visualizza Notifica per Categoria]()    
+...    
+*     
 
 
 
