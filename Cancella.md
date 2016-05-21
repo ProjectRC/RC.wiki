@@ -1,7 +1,7 @@
 [Lista API](https://github.com/ProjectRC/RC/wiki/API)
 
 # Cancella
-<table border="1">
+<table>
     <tr>
        <td><b>Proprietà</b></td>
        <td><b>Valori</b></td>
@@ -32,19 +32,19 @@
 
 ***
 
-# Cancella - Body
+# Cancella - Body    
 
- {     
-"chiave":"Chiave_annuncio_da_cancellare"        
-}    
+    {     
+        "chiave":"Chiave_annuncio_da_cancellare"        
+    }    
 
 ***
-# Risposta Cancella
+# Risposta Cancella    
 
-{      
-"result":"result"     
-"message":"Errore" || "chiave"      
-}     
+    {      
+        "result":"result"     
+        "message":"Errore" || "chiave"      
+    }     
 ***
 [Lista API](https://github.com/ProjectRC/RC/wiki/API)
 
