@@ -1,7 +1,7 @@
 [Lista API](https://github.com/ProjectRC/RC/wiki/API)
 
 # CercaUtente
-<table border="1">
+<table>
     <tr>
        <td><b>Proprietà</b></td>
        <td><b>Valori</b></td>
@@ -32,19 +32,19 @@
 
 ***
 
-# Cerca Utente - Body
+# Cerca Utente - Body    
 
- {     
+    {     
        
-}    
+    }    
 
 ***
-# Risposta Cerca Utente
+# Risposta Cerca Utente    
 
-{      
-"result":"result"     
-"message":"AnnuncioCercato"      
-}     
+    {      
+        "result":"result"     
+        "message":"AnnuncioCercato"      
+    }     
 ***
 [Lista API](https://github.com/ProjectRC/RC/wiki/API)
 
