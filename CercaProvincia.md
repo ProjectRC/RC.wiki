@@ -32,19 +32,19 @@
 
 ***
 
-# Cerca Provincia - Body
+# Cerca Provincia - Body    
 
- {     
-"provincia":"Provincia_da_cercare"        
-}    
+    {     
+        "provincia":"Provincia_da_cercare"        
+    }    
 
 ***
-# Risposta Cerca Provincia
+# Risposta Cerca Provincia    
 
-{      
-"result":"result"     
-"message":"AnnuncioCercato"      
-}     
+    {      
+        "result":"result"     
+        "message":"AnnuncioCercato"      
+    }     
 ***
 [Lista API](https://github.com/ProjectRC/RC/wiki/API)
 
