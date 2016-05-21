@@ -2,7 +2,7 @@
 
 ***
 
-* [Inserisci Offerta](git)    
+* [Inserisci Offerta](https://github.com/ProjectRC/RC/wiki/InserisciOfferta)    
 inserisce un offerta di lavoro   
 * [Visualizza Annuncio]()   
 visualizza gli ultimi 5 annunci recenti
