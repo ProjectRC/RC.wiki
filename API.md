@@ -14,7 +14,7 @@ Cerca gli annunci per città
 Cerca gli annunci per provincia
 * [Cerca Utente](https://github.com/ProjectRC/RC/wiki/CercaUtente)    
 Cerca gli annunci per Utente  
-* [Cancella Offerta](https://github.com/ProjectRC/RC/wiki/Cancella)
+* [Cancella Offerta](https://github.com/ProjectRC/RC/wiki/Cancella)    
 Cancella un annuncio tramite chiave
 
 [TORNA ALLA HOME](https://github.com/ProjectRC/RC/wiki)
