@@ -32,19 +32,19 @@
 
 ***
 
-# Cerca Titolo - Body
+# Cerca Titolo - Body    
 
- {     
-"titolo":"Titolo_da_cercare"        
-}    
+    {     
+        "titolo":"Titolo_da_cercare"        
+    }    
 
 ***
-# Risposta Cerca Titolo
+# Risposta Cerca Titolo    
 
-{      
-"result":"result"     
-"message":"AnnuncioCercato"      
-}     
+    {      
+        "result":"result"     
+        "message":"AnnuncioCercato"      
+    }     
 ***
 [Lista API](https://github.com/ProjectRC/RC/wiki/API)
 
