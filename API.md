@@ -3,7 +3,7 @@
 ***
 
 * [Inserisci Offerta](https://github.com/ProjectRC/RC/wiki/InserisciOfferta)    
-Inserisce un offerta di lavoro   
+  Inserisce un offerta di lavoro   
 * [Cerca Categoria](https://github.com/ProjectRC/RC/wiki/CercaCategoria)     
 Cerca gli annunci per categoria
 * [Cerca Titolo](https://github.com/ProjectRC/RC/wiki/CercaTitolo)     
