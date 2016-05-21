@@ -37,7 +37,7 @@
 }    
 
 ***
-# Risposta Inserisci Offerta
+# Risposta Cerca Categoria
 
 {      
 "result":"result"     
