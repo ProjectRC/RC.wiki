@@ -5,12 +5,14 @@
 ***
 
 
-## Autori
-- Melideo Andrea
-- Casaluci Stefano
-- Botticci Matteo
-- Busonero Francesco
-- Cavallaro Simone
+## Autori    
+
+    • Botticci Matteo
+    • Busonero Francesco
+    • Casaluci Stefano
+    • Cavallaro Simone
+    • Melideo Andrea
+
 
 ***
 
@@ -20,25 +22,25 @@
 ## Servizi
 <b>Servizi REST esterni</b>    
 
-       <li> Firebase </li>
-       <li> Twitter </li>
-       <li> Linkedin </li>
-       <li> Google Maps </li>
-       <li> Messenger </li>
-       <li> Microsoft Translater </li>
+       • Firebase 
+       • Twitter 
+       • Linkedin 
+       • Google Maps 
+       • Messenger 
+       • Microsoft Translater 
 <b>Servizi commerciali</b>    
 
-      <li> Twitter </li>
-      <li> Linkedin </li>
-      <li> Google Maps </li>
-      <li> Messenger </li> 
+      • Twitter 
+      • Linkedin 
+      • Google Maps 
+      • Messenger  
 <b>Servizi OAuth</b>    
 
       • Twitter 
       • Linkedin 
 <b>Servizio di notifiche asincrone</b>    
 
-      - RabbitMQ    
+      • RabbitMQ    
 
 ## API REST implementate
 [Lista API REST](https://github.com/ProjectRC/RC/wiki/API)
