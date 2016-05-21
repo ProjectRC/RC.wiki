@@ -34,8 +34,8 @@
       <li> Messenger </li> 
 <b>Servizi OAuth</b>    
 
-      <ul><li> Twitter </li>
-      <li> Linkedin </li></ul>
+      • Twitter 
+      • Linkedin 
 <b>Servizio di notifiche asincrone</b>    
 
       - RabbitMQ    
