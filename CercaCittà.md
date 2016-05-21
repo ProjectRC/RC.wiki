@@ -32,19 +32,19 @@
 
 ***
 
-# Cerca Città - Body
+# Cerca Città - Body    
 
- {     
-"citta":"Citta_da_cercare"        
-}    
+    {     
+        "citta":"Citta_da_cercare"        
+    }    
 
 ***
-# Risposta Cerca Città
+# Risposta Cerca Città    
 
-{      
-"result":"result"     
-"message":"AnnuncioCercato"      
-}     
+    {      
+        "result":"result"     
+        "message":"AnnuncioCercato"      
+    }     
 ***
 [Lista API](https://github.com/ProjectRC/RC/wiki/API)
 
