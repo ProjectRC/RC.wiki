@@ -37,7 +37,9 @@
     {     
         "titolo":"titolo_annuncio"        
         "testo":"testo_annuncio"         
-        "categoria":"categoria_annuncio"         
+        "categoria":"categoria_annuncio"  
+        "nome":"nome_utente"
+        "cognome":"cognome_utente"
         "email": "your_email"         
         "citta": "città_annuncio"         
         "provincia": "provincia_annuncio"        
